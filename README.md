@@ -3,7 +3,20 @@
 [![verify](https://github.com/Aadharbindal/AlgoScope/actions/workflows/verify.yml/badge.svg)](https://github.com/Aadharbindal/AlgoScope/actions/workflows/verify.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-A semantic debugger for algorithms.
+**A semantic debugger for algorithms.** Run real code, watch the state at every step, and see the exact moment it stopped being correct.
+
+![AlgoScope: binary search stepping through a sorted array with its code, variables and narration side by side](docs/hero.png)
+
+- **23 algorithms**: searching, sorting, linked lists, trees, graphs and DP, each with a checked loop invariant
+- **Bug Lab**: flip one decision in the code (`<=` → `<`, `mid + 1` → `mid`) and AlgoScope finds the first step where it diverges from a correct run, plus the smallest input that breaks it
+- **Your code**: write your own version in JavaScript, C, C++ or Java. It runs in the browser, and nothing is uploaded
+- **Measured complexity**: growth is measured by re-running and counting operations, not guessed
+
+![Bug Lab: toggle a classic binary-search mistake and locate where it diverges](docs/bug-lab.png)
+
+**Quickstart:** `npm install && npm run dev`, then open http://localhost:3000.
+
+---
 
 Most algorithm visualisers animate a canned implementation. Most debuggers show you variables with no idea what they mean. AlgoScope sits in the gap: it runs an instrumented implementation, produces an execution trace, and then interprets that trace in algorithm-level terms — this is a search window, these indices are ruled out, this invariant just broke.
 
@@ -291,8 +304,8 @@ Several things are deliberately **not** built:
 
 ## Roadmap
 
-- More of the subset the interpreter refuses: strings are read-only, there are no pointers to
-  locals, and templates are parsed but not modelled. Each of those is a refusal with a message
+- More of the subset the interpreter refuses: strings are read-only and templates are parsed but
+  not modelled. Each of those is a refusal with a message
   today, which is the right failure — but the list should get shorter.
 - Lens inference for unseen code: heuristics, then structural matching, then a model-proposed lens —
   always validated against a real run before it renders, with graceful fallback to the plain
