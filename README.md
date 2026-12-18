@@ -7,7 +7,7 @@
 
 ![AlgoScope: binary search stepping through a sorted array with its code, variables and narration side by side](docs/hero.png)
 
-- **23 algorithms**: searching, sorting, linked lists, trees, graphs and DP, each with a checked loop invariant
+- **32 algorithms**: searching, sorting, strings, linked lists, trees, graphs and DP, each with a checked loop invariant
 - **Bug Lab**: flip one decision in the code (`<=` → `<`, `mid + 1` → `mid`) and AlgoScope finds the first step where it diverges from a correct run, plus the smallest input that breaks it
 - **Your code**: write your own version in JavaScript, C, C++ or Java. It runs in the browser, and nothing is uploaded
 - **Measured complexity**: growth is measured by re-running and counting operations, not guessed
@@ -115,17 +115,18 @@ operations, and a step cap that stopped *recording* a run without stopping the r
 
 ## Algorithms
 
-Twenty-three, chosen so that between them they exercise every visual primitive rather than to pad
+Thirty-two, chosen so that between them they exercise every visual primitive rather than to pad
 a list.
 
 | Category | Algorithms |
 |---|---|
 | Searching | Linear Search · Binary Search · Two Sum (sorted) · Two Sum (unsorted, with a map) · Next Greater Element |
-| Sorting | Bubble · Selection · Insertion · Merge · Quick |
-| Linked lists | Reverse a Linked List · Cycle Detection (Floyd's) |
-| Trees | In-order Traversal · Level-order Traversal (BFS) |
-| Graphs | Shortest Path in a Grid (BFS) · Breadth-first Search · Depth-first Search · Topological Sort (Kahn's) · Dijkstra's Shortest Path |
-| Dynamic programming | Maximum Subarray — brute force · running total · Kadane's · Edit Distance |
+| Sorting | Bubble · Selection · Insertion · Merge · Quick · Heap |
+| Strings | Palindrome Check · Longest Substring Without Repeats · Trie (Prefix Tree) |
+| Linked lists | Reverse a Linked List — iterative · recursive · Cycle Detection (Floyd's) |
+| Trees | Search a Binary Search Tree · In-order Traversal — recursive · iterative · Level-order Traversal (BFS) |
+| Graphs | Shortest Path in a Grid (BFS) · Breadth-first Search · Depth-first Search · Topological Sort (Kahn's) · Dijkstra's Shortest Path · Union-Find |
+| Dynamic programming | Maximum Subarray — brute force · running total · Kadane's · Edit Distance · All Subsets (Backtracking) |
 
 Each ships a mutation set, named variants, edge cases, a checked loop invariant, predict-then-reveal
 checkpoints, and a lane the reader can write their own version in. Three of them are also arranged
